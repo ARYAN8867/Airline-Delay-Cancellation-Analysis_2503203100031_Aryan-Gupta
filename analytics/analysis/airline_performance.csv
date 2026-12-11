@@ -1,0 +1,6 @@
+airline,total_flights,avg_departure_delay,avg_arrival_delay,cancelled_flights
+AS,206,87.43,100.06,19
+AA,200,79.5,93.77,18
+DL,198,83.73,97.8,19
+UA,198,80.2,93.57,8
+WN,198,89.18,104.08,18

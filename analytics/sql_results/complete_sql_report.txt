@@ -1,0 +1,62 @@
+
+01_total_flights
+['total_flights']
+(1000,)
+
+02_airline_flights
+['airline', 'total_flights']
+('AA', 200)
+('AS', 206)
+('DL', 198)
+('UA', 198)
+('WN', 198)
+
+03_cancelled_flights
+['cancelled_flights']
+(82,)
+
+04_departure_delay
+['avg_departure_delay']
+(83.98,)
+
+05_arrival_delay
+['avg_arrival_delay']
+(97.82,)
+
+06_cancellation_reasons
+['cancellation_reason', 'total']
+('Airline', 27)
+('NAS', 17)
+('Security', 19)
+('Weather', 19)
+
+07_airline_average_delay
+['airline', 'avg_delay']
+('WN', 104.08)
+('AS', 100.06)
+('DL', 97.8)
+('AA', 93.77)
+('UA', 93.57)
+
+08_top_delayed_routes
+['route', 'avg_delay']
+('ORD-SFO', 149.67)
+('DEN-DFW', 133.47)
+('ATL-SEA', 125.7)
+('SEA-LAX', 124.56)
+('LAX-JFK', 124.27)
+
+09_airline_delay_summary
+['airline_code', 'total_flights', 'avg_arrival_delay', 'cancelled_flights']
+('AA', 200, 93.77, 18)
+('AS', 206, 100.06, 19)
+('DL', 198, 97.8, 19)
+('UA', 198, 93.57, 8)
+('WN', 198, 104.08, 18)
+
+10_cancellation_summary
+['reason_name', 'total_cancellations']
+('Airline', 27)
+('NAS', 17)
+('Security', 19)
+('Weather', 19)

@@ -1,0 +1,6 @@
+airline_code,total_flights,avg_arrival_delay,cancelled_flights
+AA,200,93.77,18
+AS,206,100.06,19
+DL,198,97.8,19
+UA,198,93.57,8
+WN,198,104.08,18
