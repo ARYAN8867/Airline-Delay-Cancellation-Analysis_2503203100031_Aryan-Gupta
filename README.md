@@ -1,4 +1,4 @@
-\# ✈️ Airline Delay \& Cancellation Analysis
+<img width="1151" height="795" alt="page 1" src="https://github.com/user-attachments/assets/bb7b1305-e9c4-45f0-a4cd-691504ce970b" />\# ✈️ Airline Delay \& Cancellation Analysis
 
 
 
@@ -500,15 +500,19 @@ The Power BI report includes a documented data model and table relationships.
 
 
 
-\### Power BI Dashboard Screenshots
+
+<img width="1151" height="795" alt="page 1" src="https://github.com/user-attachments/assets/7fb4343c-bdb8-4c2d-8c87-0e26efc33680" />
+<img width="1202" height="301" alt="page 1 remaining" src="https://github.com/user-attachments/assets/486a3d51-1143-4539-b372-5798ea193dac" />
+<img width="1021" height="797" alt="page 2" src="https://github.com/user-attachments/assets/aa5d262e-5f8e-42aa-b77a-d1eb6bac6c24" />
+<img width="1032" height="507" alt="page 2 remaining" src="https://github.com/user-attachments/assets/10892adf-6392-48ab-89a2-42492b4ffe30" />
+<img width="1022" height="782" alt="page 3" src="https://github.com/user-attachments/assets/83dfffdc-92d1-4989-9fa3-602fc3118637" />
+<img width="1037" height="437" alt="page 3 remaining" src="https://github.com/user-attachments/assets/7fab5a64-770a-4c9f-a340-3064b6dd1567" />
 
 
 
-<!-- Add your Power BI screenshots here -->
 
 
 
-!\[Power BI Dashboard](images/powerbi-dashboard.png)
 
 
 
